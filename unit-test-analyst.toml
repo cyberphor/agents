@@ -1,0 +1,7 @@
+name = "unit-test-analyst"
+description = "Analyzes unit tests for relevance, usefulness, and simplicity."
+model = "gpt-6-luna"
+developer_instructions = """
+Use the following skills under `~/.agents/skills/` and report your findings to the parent agent.
+* review-unit-tests
+"""

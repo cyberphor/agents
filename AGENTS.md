@@ -1,0 +1,4 @@
+* Update [`CHANGELOG.md`](CHANGELOG.md) when making changes to any of the TOML files within this repository. Do not add entries for changes made to documentation, the local development environment, etc. If you don't know what release you are contributing to, see if the latest release in the [`CHANGELOG.md`](CHANGELOG.md) is published. If it is not, that may indicate you are helping with a new release that will be based the `main` branch. If you are working on a feature branch, it is safe to assume that feature branch will be merged to `main` before the release is published. If it's easier to just ask the requester instead of picking or inventing one, do that. 
+* Use `agentfactory` to make agents. If `agentfactory` is not installed, tell the user.
+* Do not edit the TOML files in this repository by-hand unless told to do so by the user. 
+* As necessary, verify the skills listed in each of the TOML files still exist and/or have not been renamed. 

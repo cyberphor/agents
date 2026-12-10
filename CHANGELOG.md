@@ -17,6 +17,7 @@
 * Added personal skills to 11 agents for engineering, reporting, unit test review, and VEX authoring.
 * Added ClamAV, Grype, Mermaid, OWASP ZAP, Semgrep, and Sigma skills to agent configurations.
 * Added the `loki` skill to the `detection-engineer`, `observability-engineer`, and `threat-hunter` agents.
+* Added the `zensical` skill to the `technical-writer` agent for writing and organizing project guides.
 
 ### Changed
 

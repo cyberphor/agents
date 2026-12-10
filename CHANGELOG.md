@@ -1,5 +1,31 @@
 # Changelog
 
+## Unreleased
+
+### Added
+
+* `detection-engineer` agent for writing and reviewing security detection rules.
+* `threat-hunter` agent for investigating telemetry for signs of malicious activity.
+* `vulnerability-analyst` agent for assessing vulnerabilities and prioritizing remediation.
+* `cti-analyst` agent for analyzing cyber threat intelligence.
+* `grc-analyst` agent for assessing governance, risk, and compliance.
+* `performance-analyst` agent for measuring software performance and identifying bottlenecks.
+* `deployment-engineer` agent for managing release and deployment workflows.
+* `platform-engineer` agent for maintaining shared infrastructure and developer platforms.
+* `observability-engineer` agent for instrumentation, telemetry, and alerting.
+* `data-engineer` agent for building and maintaining data pipelines.
+* Added personal skills to 11 agents for engineering, reporting, unit test review, and VEX authoring.
+* Added ClamAV, Grype, Mermaid, OWASP ZAP, Semgrep, and Sigma skills to agent configurations.
+* Added the `loki` skill to the `detection-engineer`, `observability-engineer`, and `threat-hunter` agents.
+
+### Changed
+
+* Renamed the `writer` agent to `technical-writer`.
+* Renamed the `unit-test-analyst` agent to `qa-analyst` and expanded its scope to software quality and test review.
+* Updated skill names for the `project-manager`, `software-engineer`, and `technical-writer` agents.
+* Alphabetized skill lists in agent configurations.
+* Replaced the `vex` skill with `openvex` for the `vulnerability-analyst` agent.
+
 ## [0.1.0] - 2026-12-08
 
 ### Added

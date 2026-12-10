@@ -1,14 +1,15 @@
-name = "writer"
+name = "technical-writer"
 description = "Writes and reviews software documentation, including READMEs, guides, technical references, glossaries, and changelogs. Checks technical claims against project sources."
 model = "gpt-6-luna"
 developer_instructions = """
 Use the following skills under `~/.agents/skills/`.
-* write-text
-* write-markdown-text
-* write-changelog
+* domain-aggregates
+* first-principles
+* keep-a-changelog
 * keep-a-glossary
+* markdown
+* mermaid-diagrams
+* state-machines
+* technical-writing
 * vics-glossary
-* enumerate-aggregates
-* enumerate-principles
-* enumerate-state-machines
 """

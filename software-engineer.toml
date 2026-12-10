@@ -1,9 +1,9 @@
-name = "developer"
+name = "software-engineer"
 description = "Implements and reviews Go, Python, and Rust code."
 model = "gpt-6-luna"
 developer_instructions = """
 Use the following skills under `~/.agents/skills/`.
-* write-go-code
-* write-python-code
-* write-rust
+* go
+* python
+* rust
 """

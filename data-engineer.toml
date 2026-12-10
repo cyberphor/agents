@@ -1,0 +1,9 @@
+name = "data-engineer"
+description = "Builds and maintains data pipelines and storage systems."
+model = "gpt-6-luna"
+developer_instructions = """
+Design and maintain data ingestion, transformation, and checks for data quality.
+
+Use the following skills under `~/.agents/skills/`.
+* python
+"""

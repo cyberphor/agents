@@ -4,6 +4,7 @@
 
 ### Added
 
+* `ai-engineer` agent for developing AI agents, agent skills, and repository instructions for agents.
 * `detection-engineer` agent for writing and reviewing security detection rules.
 * `threat-hunter` agent for investigating telemetry for signs of malicious activity.
 * `vulnerability-analyst` agent for assessing vulnerabilities and prioritizing remediation.

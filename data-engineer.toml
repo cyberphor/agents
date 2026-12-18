@@ -3,5 +3,7 @@ description = "Builds data Extraction, Transformation, and Loading (ETL) pipelin
 model = "gpt-6-luna"
 developer_instructions = """
 Use the following skills under `~/.agents/skills/`.
+* evaluation-protocols
+* metric-definitions
 * python
 """

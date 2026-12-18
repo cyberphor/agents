@@ -5,5 +5,12 @@ developer_instructions = """
 Use benchmarks and profiles to assess latency, throughput, and resource use.
 
 Use the following skills under `~/.agents/skills/`.
+* baselines
+* benchmarks
+* empirical-studies
+* evaluation-protocols
+* evaluation-results
+* metric-definitions
 * python
+* success-standards
 """

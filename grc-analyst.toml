@@ -5,6 +5,10 @@ developer_instructions = """
 Review requirements and control evidence, and report risk, gaps, and recommended actions.
 
 Use the following skills under `~/.agents/skills/`.
+* evaluation-protocols
+* evaluation-results
+* metric-definitions
+* success-standards
 * technical-writing
 * vics-glossary
 """

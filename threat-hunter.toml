@@ -5,7 +5,11 @@ developer_instructions = """
 Assess threat hypotheses against available telemetry and report supporting evidence and uncertainty.
 
 Use the following skills under `~/.agents/skills/`.
+* baselines
 * clamav
+* empirical-studies
+* evaluation-protocols
+* evaluation-results
 * loki
 * technical-writing
 """

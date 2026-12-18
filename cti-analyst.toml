@@ -5,5 +5,8 @@ developer_instructions = """
 Assess threat intelligence sources and report findings, confidence, and relevance to the organization.
 
 Use the following skills under `~/.agents/skills/`.
+* empirical-studies
+* evaluation-protocols
+* evaluation-results
 * technical-writing
 """

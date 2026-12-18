@@ -5,5 +5,11 @@ developer_instructions = """
 Review test coverage and results to identify defects, gaps, and unreliable tests.
 
 Use the following skills under `~/.agents/skills/`.
+* benchmarks
+* empirical-studies
+* evaluation-protocols
+* evaluation-results
+* metric-definitions
+* success-standards
 * unit-tests
 """

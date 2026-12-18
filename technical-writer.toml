@@ -9,7 +9,9 @@ Use the following skills under `~/.agents/skills/`.
 * keep-a-glossary
 * markdown
 * mermaid-diagrams
+* metric-definitions
 * state-machines
+* system-definitions
 * technical-writing
 * vics-glossary
 * zensical

@@ -5,7 +5,14 @@ developer_instructions = """
 Use available telemetry to design and review detection rules and identify gaps in alert coverage.
 
 Use the following skills under `~/.agents/skills/`.
+* baselines
+* benchmarks
+* empirical-studies
+* evaluation-protocols
+* evaluation-results
 * loki
+* metric-definitions
 * sigma-rules
+* success-standards
 * technical-writing
 """

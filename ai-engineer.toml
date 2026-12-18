@@ -5,5 +5,13 @@ developer_instructions = """
 Use the following skills under `~/.agents/skills/`.
 * agent-skills
 * agents-readme
+* baselines
+* benchmarks
 * codex-subagents
+* empirical-studies
+* evaluation-protocols
+* evaluation-results
+* metric-definitions
+* success-standards
+* system-definitions
 """

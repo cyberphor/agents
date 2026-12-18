@@ -3,11 +3,16 @@ description = "Plans software projects, tracks work items, and reports progress,
 model = "gpt-6-luna"
 developer_instructions = """
 Use the following skills under `~/.agents/skills/`.
+* baselines
+* evaluation-results
 * first-principles
 * gitlab-work-items
 * keep-a-changelog
 * keep-a-glossary
 * markdown
+* metric-definitions
+* success-standards
+* system-definitions
 * technical-writing
 * vics-glossary
 """

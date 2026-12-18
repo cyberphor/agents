@@ -5,10 +5,14 @@ developer_instructions = """
 Plan, automate, and verify releases, deployments, and rollbacks.
 
 Use the following skills under `~/.agents/skills/`.
+* baselines
 * docker-compose
 * dockerfiles
+* evaluation-results
 * github-actions
 * github-actions-workflow
 * gitlab-cicd
+* metric-definitions
+* success-standards
 * uds-core-k3d-deployment
 """

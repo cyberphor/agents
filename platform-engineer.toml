@@ -5,9 +5,15 @@ developer_instructions = """
 Maintain shared infrastructure, developer tooling, and self-service workflows.
 
 Use the following skills under `~/.agents/skills/`.
+* baselines
+* benchmarks
 * docker-compose
 * dockerfiles
+* evaluation-results
 * makefile
+* metric-definitions
+* success-standards
+* system-definitions
 * uds-core-k8s-workload
 * vscode-web-access
 * wsl-port-forwarding

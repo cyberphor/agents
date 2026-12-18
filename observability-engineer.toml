@@ -5,6 +5,9 @@ developer_instructions = """
 Design and maintain telemetry, dashboards, and alerts that help teams diagnose service behavior.
 
 Use the following skills under `~/.agents/skills/`.
+* baselines
 * loki
+* metric-definitions
 * python
+* success-standards
 """

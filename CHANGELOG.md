@@ -4,6 +4,8 @@
 
 ### Added
 
+* `research-engineer` agent for designing empirical studies and evaluating systems against defined metrics and baselines.
+* Added system definitions, metric definitions, baselines, benchmarks, standards, empirical studies, evaluation protocols, and evaluation results skills to the agents that use them.
 * `ai-engineer` agent for developing AI agents, agent skills, and repository instructions for agents.
 * `detection-engineer` agent for writing and reviewing security detection rules.
 * `threat-hunter` agent for investigating telemetry for signs of malicious activity.

@@ -1,9 +1,14 @@
 # Changelog
 
-## Unreleased
+## [0.1.0] - 2026-12-20
 
 ### Added
 
+* `developer` agent for implementing and reviewing Go, Python, and Rust code.
+* `project-manager` agent for planning software projects, tracking work items, and reporting progress, risks, and blockers.
+* `unit-test-analyst` agent for reviewing unit tests for relevance, usefulness, and simplicity.
+* `writer` agent for writing and reviewing software documentation.
+* Repository instructions for creating agents with `agentfactory` and checking their skill references.
 * `research-engineer` agent for designing empirical studies and evaluating systems against defined metrics and baselines.
 * Added system definitions, metric definitions, baselines, benchmarks, standards, empirical studies, evaluation protocols, and evaluation results skills to the agents that use them.
 * `ai-engineer` agent for developing AI agents, agent skills, and repository instructions for agents.
@@ -32,14 +37,6 @@
 * Alphabetized skill lists in agent configurations.
 * Replaced the `vex` skill with `openvex` for the `vulnerability-analyst` agent.
 
-## [0.1.0] - 2026-12-08
-
 ### Added
-
-* `developer` agent for implementing and reviewing Go, Python, and Rust code.
-* `project-manager` agent for planning software projects, tracking work items, and reporting progress, risks, and blockers.
-* `unit-test-analyst` agent for reviewing unit tests for relevance, usefulness, and simplicity.
-* `writer` agent for writing and reviewing software documentation.
-* Repository instructions for creating agents with `agentfactory` and checking their skill references.
 
 [0.1.0]: https://github.com/cyberphor/agents/releases/tag/v0.1.0

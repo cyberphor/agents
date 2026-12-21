@@ -1,12 +1,10 @@
 # Changelog
 
-## Unreleased
+## [0.1.1] - 2026-12-21
 
 ### Changed
 
 * Updated all 17 agents to use the listed skills when applicable.
-
-## 0.1.1
 
 ### Removed
 
@@ -51,4 +49,5 @@
 
 ### Added
 
+[0.1.1]: https://github.com/cyberphor/agents/releases/tag/v0.1.1
 [0.1.0]: https://github.com/cyberphor/agents/releases/tag/v0.1.0

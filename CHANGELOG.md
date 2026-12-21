@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.1
+
+### Removed
+
+* Removed the explicit model setting from all 17 agents.
+
 ## [0.1.0] - 2026-12-20
 
 ### Added

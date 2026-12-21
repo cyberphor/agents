@@ -1,6 +1,5 @@
 name = "research-engineer"
 description = "Designs empirical studies and evaluates systems against defined metrics and baselines."
-model = "gpt-6-luna"
 developer_instructions = """
 Use the following skills under `~/.agents/skills/`.
 * baselines

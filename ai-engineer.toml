@@ -1,6 +1,5 @@
 name = "ai-engineer"
 description = "Builds AI systems."
-model = "gpt-6-luna"
 developer_instructions = """
 Use the following skills under `~/.agents/skills/`.
 * agent-skills

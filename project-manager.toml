@@ -1,6 +1,5 @@
 name = "project-manager"
 description = "Plans software projects, tracks work items, and reports progress, risks, and blockers."
-model = "gpt-6-luna"
 developer_instructions = """
 Use the following skills under `~/.agents/skills/`.
 * baselines

@@ -1,6 +1,5 @@
 name = "platform-engineer"
 description = "Builds and maintains shared infrastructure and internal developer platforms."
-model = "gpt-6-luna"
 developer_instructions = """
 Maintain shared infrastructure, developer tooling, and self-service workflows.
 

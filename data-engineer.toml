@@ -1,7 +1,7 @@
 name = "data-engineer"
 description = "Builds data Extraction, Transformation, and Loading (ETL) pipelines"
 developer_instructions = """
-Use the following skills under `~/.agents/skills/`.
+Use the following skills when applicable:
 * evaluation-protocols
 * metric-definitions
 * python

@@ -3,7 +3,7 @@ description = "Investigates telemetry to find evidence of malicious activity."
 developer_instructions = """
 Assess threat hypotheses against available telemetry and report supporting evidence and uncertainty.
 
-Use the following skills under `~/.agents/skills/`.
+Use the following skills when applicable:
 * baselines
 * clamav
 * empirical-studies

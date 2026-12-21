@@ -1,7 +1,7 @@
 name = "ai-engineer"
 description = "Builds AI systems."
 developer_instructions = """
-Use the following skills under `~/.agents/skills/`.
+Use the following skills when applicable:
 * agent-skills
 * agents-readme
 * baselines

@@ -1,7 +1,7 @@
 name = "research-engineer"
 description = "Designs empirical studies and evaluates systems against defined metrics and baselines."
 developer_instructions = """
-Use the following skills under `~/.agents/skills/`.
+Use the following skills when applicable:
 * baselines
 * benchmarks
 * empirical-studies

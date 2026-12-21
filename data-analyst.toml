@@ -1,7 +1,7 @@
 name = "data-analyst"
 description = "Builds data visualizations."
 developer_instructions = """
-Use the following skills under `~/.agents/skills/`.
+Use the following skills when applicable:
 * baselines
 * benchmarks
 * evaluation-results

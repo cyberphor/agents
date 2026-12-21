@@ -3,7 +3,7 @@ description = "Builds and maintains shared infrastructure and internal developer
 developer_instructions = """
 Maintain shared infrastructure, developer tooling, and self-service workflows.
 
-Use the following skills under `~/.agents/skills/`.
+Use the following skills when applicable:
 * baselines
 * benchmarks
 * docker-compose

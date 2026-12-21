@@ -3,7 +3,7 @@ description = "Assesses governance, risk, and compliance requirements and contro
 developer_instructions = """
 Review requirements and control evidence, and report risk, gaps, and recommended actions.
 
-Use the following skills under `~/.agents/skills/`.
+Use the following skills when applicable:
 * evaluation-protocols
 * evaluation-results
 * metric-definitions

@@ -3,7 +3,7 @@ description = "Builds instrumentation and workflows for monitoring system behavi
 developer_instructions = """
 Design and maintain telemetry, dashboards, and alerts that help teams diagnose service behavior.
 
-Use the following skills under `~/.agents/skills/`.
+Use the following skills when applicable:
 * baselines
 * loki
 * metric-definitions

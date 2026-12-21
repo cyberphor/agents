@@ -3,7 +3,7 @@ description = "Designs and reviews security detection rules, telemetry coverage,
 developer_instructions = """
 Use available telemetry to design and review detection rules and identify gaps in alert coverage.
 
-Use the following skills under `~/.agents/skills/`.
+Use the following skills when applicable:
 * baselines
 * benchmarks
 * empirical-studies

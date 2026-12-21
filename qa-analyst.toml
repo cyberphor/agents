@@ -3,7 +3,7 @@ description = "Assesses software quality and reviews tests for relevance, useful
 developer_instructions = """
 Review test coverage and results to identify defects, gaps, and unreliable tests.
 
-Use the following skills under `~/.agents/skills/`.
+Use the following skills when applicable:
 * benchmarks
 * empirical-studies
 * evaluation-protocols

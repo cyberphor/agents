@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+### Changed
+
+* Updated all 17 agents to use the listed skills when applicable.
+
 ## 0.1.1
 
 ### Removed
